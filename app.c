@@ -1,5 +1,5 @@
 #include<stdio.h>
-main()
+int main()
 {
-  printf("happy new year");
+   printf("happy new year");
 } 
